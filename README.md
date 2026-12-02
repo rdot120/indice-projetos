@@ -20,13 +20,14 @@ Portfólio de projetos de `rdot120`. Os links apontam para repositórios privado
 | [nutri-assistent](https://github.com/rdot120/nutri-assistent) | Automação desktop para preenchimento de tabelas nutricionais |
 | [gerenciador-de-convites](https://github.com/rdot120/gerenciador-de-convites) | Automação de convites e geração de documentos |
 
-## 🔌 Hardware / ESP32 (4)
+## 🔌 Hardware / Firmware (5)
 
 | Repositório | Descrição |
 |---|---|
 | [relogio-eink](https://github.com/rdot120/relogio-eink) | Relógio e calendário com ESP32 e tela e-paper, com case 3D |
 | [irrigacao-esp32](https://github.com/rdot120/irrigacao-esp32) | Irrigação automática com ESP32 e sensor de umidade |
 | [petFeeder](https://github.com/rdot120/petFeeder) | Alimentador automático para pets com ESP32 |
+| [klipp8](https://github.com/rdot120/klipp8) | Kit Klipper para impressora 3D custom estilo AM8 (SKR Mini E3 V3, RPi 3B, TFT35 SPI, BLTouch) |
 | [irrigacao-esp32-project](https://github.com/rdot120/irrigacao-esp32-project) | Versão anterior (arquivada) do projeto de irrigação |
 
 ## Organização interna
